@@ -1,0 +1,5 @@
+LAB9_AES_KEY
+.env
+.env.*
+__pycache__/
+*.pyc
